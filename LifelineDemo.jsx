@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from "react";
+const { useState, useEffect, useRef } = React;
 
 const T = {
   bg:"#FAFAF8", card:"#FFFFFF", text:"#1D1D1F", sub:"#86868B", mute:"#AEAEB2",
@@ -679,7 +679,7 @@ function DetailView({ c, onBack }) {
 }
 
 /* ── App ── */
-export default function App() {
+function App() {
   const [started, setStarted] = useState(true);
   const [tab, setTab] = useState("dashboard");
   const [detail, setDetail] = useState(null);
@@ -726,3 +726,6 @@ export default function App() {
     </div>
   );
 }
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(<App />);
